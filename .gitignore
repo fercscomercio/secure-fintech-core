@@ -1,0 +1,15 @@
+# Secretos y Entorno
+.env
+config.ini
+*.key
+*.pem
+
+# Dependencias y Cache
+venv/
+node_modules/
+__pycache__/
+
+# IDEs y Editores
+.vscode/
+.idea/
+.DS_Store
